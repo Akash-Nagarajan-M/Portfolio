@@ -114,6 +114,23 @@
   -webkit-text-fill-color: transparent;
 }
 
+.red-text-gradient {
+  /* background: -webkit-linear-gradient(#eee, #333); */
+  background: #de3a3a; /* fallback for old browsers */
+  background: -webkit-linear-gradient(
+    to top,
+    #ef0909,
+    #d66060
+  ); /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(
+    to top,
+    #ef0909,
+    #d66060
+  ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
 /* canvas- styles */
 .canvas-loader {
   font-size: 10px;
