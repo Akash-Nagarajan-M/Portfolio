@@ -32,6 +32,7 @@ import tesla from "./company/tesla.png";
 import voicebasedmail from "./voicebasedmail.png";
 import goveggies from "./goveggies.png";
 import photoeditor from "./photoeditor.png";
+import ccpc from "./ccpc.jpg";
 
 export {
   logo,
@@ -47,6 +48,7 @@ export {
   figma,
   git,
   goveggies,
+  ccpc,
   html,
   javascript,
   mongodb,

@@ -26,7 +26,7 @@ import {
   goveggies,
   voicebasedmail,
   photoeditor,
-  threejs,
+  ccpc,
 } from "../assets";
 
 export const navLinks = [
@@ -177,6 +177,23 @@ const projects = [
     image: photoeditor,
     source_code_link: "https://github.com/Akash-Nagarajan-M/Pixel-Perfection",
   },
+  {
+    name: "Cloud Counselage App",
+    description:
+      "A flutter app created based on the works of cloud counselage company.Firebase is used for backend connectivity",
+    tags: [
+      {
+        name: "flutter",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "firebase",
+        color: "green-text-gradient",
+      },
+    ],
+    image: ccpc,
+    source_code_link: "https://github.com/adithya-subramani/HACKATHON-2022-KAPA-ADITHYA-SUBRAMANI-R",
+  }
 ];
 
 export { technologies,projects };
