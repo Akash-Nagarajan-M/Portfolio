@@ -33,8 +33,8 @@ const Contact = () => {
 
     emailjs
       .send(
-        import.meta.env.VITE_APP_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_APP_EMAILJS_TEMPLATE_ID,
+        service_zfv8fn9,
+        template_ehrs22h,
         {
           from_name: form.name,
           to_name: "Akash Nagarajan",
@@ -42,7 +42,7 @@ const Contact = () => {
           to_email: "akashnagarajanm@gmail.com",
           message: form.message,
         },
-        import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY
+        ru1EzrV3fIzLrDkiY,
       )
       .then(
         () => {
