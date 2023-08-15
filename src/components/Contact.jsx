@@ -33,8 +33,8 @@ const Contact = () => {
 
     emailjs
       .send(
-        service_zfv8fn9,
-        template_ehrs22h,
+        "service_zfv8fn9",
+        "template_ehrs22h",
         {
           from_name: form.name,
           to_name: "Akash Nagarajan",
@@ -42,7 +42,7 @@ const Contact = () => {
           to_email: "akashnagarajanm@gmail.com",
           message: form.message,
         },
-        ru1EzrV3fIzLrDkiY,
+        "ru1EzrV3fIzLrDkiY",
       )
       .then(
         () => {
