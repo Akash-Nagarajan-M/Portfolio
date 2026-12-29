@@ -100,7 +100,7 @@ body { background: var(--ink); color: #f2f5fc; }
 .hero-foot { position: absolute; bottom: 25px; left: 0; right: 0; border-top: 1px solid var(--line); padding-top: 19px; }
 .hero-foot a { color: var(--muted); }
 
-.portfolio-section { padding-block: clamp(60px, 8vw, 115px); border-top: 1px solid var(--line); }
+.portfolio-section { padding-block: clamp(32px, 4vw, 60px); border-top: 1px solid var(--line); }
 .section-heading h2, .about-layout h2 {
   font-size: clamp(42px, 5vw, 76px); font-weight: 650; line-height: 1.08;
   letter-spacing: -.065em; margin-top: 12px; color: #f4f6ff;
@@ -137,7 +137,7 @@ body { background: var(--ink); color: #f2f5fc; }
 .contact-aside { border: 1px solid var(--line); border-radius: 14px; padding: 24px; background: radial-gradient(ellipse at 100% 0%, #293258, transparent 75%), var(--panel); }
 .contact-aside h2 { font-size: clamp(23px, 2.5vw, 34px); font-weight: 600; letter-spacing: -.06em; line-height: 1.12; margin: 14px 0 10px; }
 .contact-aside > p:not(.eyebrow) { color: var(--muted); line-height: 1.7; }
-#contact { padding-block: clamp(42px, 5vw, 72px); }
+#contact { padding-block: clamp(28px, 3vw, 44px); }
 #contact .bg-black-100 { background: var(--panel); border: 1px solid var(--line); padding: 22px; border-radius: 14px; }
 #contact h3 { font-size: clamp(30px, 3vw, 44px); line-height: 1.1; }
 #contact form { margin-top: 18px; gap: 12px; }
