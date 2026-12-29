@@ -34,6 +34,8 @@ export const navLinks = [
     id: "about",
     title: "About",
   },
+  { id: "experience", title: "Experience" },
+  { id: "credentials", title: "Credentials" },
   {
     id: "projects",
     title: "Projects",

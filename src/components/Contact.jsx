@@ -122,7 +122,7 @@ const Contact = () => {
       </motion.div>
 
       <aside className="contact-aside">
-        <p className="eyebrow">04 / CONTACT</p>
+        <p className="eyebrow">06 / CONTACT</p>
         <h2>Have a project in mind?</h2>
         <p>Send a message to discuss an opportunity, collaboration, or idea.</p>
         <a className="text-link" href="mailto:akashnagarajanm@gmail.com">Email me ↗</a>

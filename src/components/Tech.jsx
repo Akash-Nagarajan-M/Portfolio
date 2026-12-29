@@ -5,7 +5,7 @@ import { technologies } from "../constants";
 const Tech = () => (
   <>
     <div className="section-heading">
-      <p className="eyebrow">03 / TOOLKIT</p>
+      <p className="eyebrow">05 / TOOLKIT</p>
       <h2>Technologies<span className="accent">.</span></h2>
     </div>
     <div className="tech-grid">

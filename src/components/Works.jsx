@@ -6,7 +6,7 @@ import { github } from "../assets";
 const Works = () => (
   <>
     <div className="section-heading">
-      <p className="eyebrow">02 / SELECTED WORK</p>
+      <p className="eyebrow">04 / SELECTED WORK</p>
       <h2>Projects<span className="accent">.</span></h2>
       <p className="section-intro">A selection of applications spanning web development, creative tools, and mobile experiences.</p>
     </div>

@@ -1,6 +1,8 @@
 import { BrowserRouter } from "react-router-dom";
 
 import { About, Contact, Hero, Navbar, Tech, Works } from "./components";
+import Experience from "./components/Experience";
+import Credentials from "./components/Credentials";
 import "./portfolio.css";
 
 const App = () => {
@@ -11,6 +13,8 @@ const App = () => {
         <main>
           <Hero />
           <About />
+          <Experience />
+          <Credentials />
           <Works />
           <Tech />
           <Contact />
