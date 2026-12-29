@@ -5,6 +5,7 @@ import emailjs from "@emailjs/browser";
 import { styles } from "../styles";
 import { SectionWrapper } from "../hoc";
 import { slideIn } from "../utils/motion";
+import SocialLinks from "./SocialLinks";
 
 const Contact = () => {
   const formRef = useRef();
@@ -125,6 +126,7 @@ const Contact = () => {
         <h2>Have a project in mind?</h2>
         <p>Send a message to discuss an opportunity, collaboration, or idea.</p>
         <a className="text-link" href="mailto:akashnagarajanm@gmail.com">Email me ↗</a>
+        <SocialLinks />
       </aside>
     </div>
   );
