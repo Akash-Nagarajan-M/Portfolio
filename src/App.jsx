@@ -1,24 +1,21 @@
 import { BrowserRouter } from "react-router-dom";
 
-import { About, Contact, Hero, Navbar, Tech, Works, StarsCanvas } from "./components";
+import { About, Contact, Hero, Navbar, Tech, Works } from "./components";
+import "./portfolio.css";
 
 const App = () => {
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
-      <div className='relative z-0 bg-primary'>
-        <div className='bg-hero-pattern bg-cover bg-no-repeat bg-center'>
-          <Navbar />
+      <div className="portfolio-app">
+        <Navbar />
+        <main>
           <Hero />
-        </div>
-        <About />
-        
-        <Tech />
-        <Works />
-        
-        <div className='relative z-0'>
+          <About />
+          <Works />
+          <Tech />
           <Contact />
-          <StarsCanvas />
-        </div>
+        </main>
+        <footer className="site-footer"><span>© Akash Nagarajan</span><a href="#home">Back to top ↑</a></footer>
       </div>
     </BrowserRouter>
   );

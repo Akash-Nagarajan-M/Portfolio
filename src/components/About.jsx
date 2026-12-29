@@ -1,33 +1,17 @@
 import React from "react";
-import Tilt from "react-tilt";
-import { motion } from "framer-motion";
-
-import { styles } from "../styles";
 import { SectionWrapper } from "../hoc";
-import { fadeIn, textVariant } from "../utils/motion";
 
-const About = () => {
-  return (
-    <>
-      <motion.div variants={textVariant()}>
-        <p className={styles.sectionSubText}>Introduction</p>
-        <h2 className={styles.sectionHeadText}>Overview.</h2>
-      </motion.div>
-
-      <motion.p
-        variants={fadeIn("", "", 0.1, 1)}
-        className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
-      >
-      As a driven and versatile individual,I am eager to embark on a fulfilling 
-      career in the field of software development. With a passion for 
-      problem-solving and a strong ability to learn quickly, I am excited to 
-      contribute my skills to create innovative solutions that address real-world
-      challenges. 
-      </motion.p>
-
-      
-    </>
-  );
-};
-
+const About = () => (
+  <div className="about-layout">
+    <div className="section-heading">
+      <p className="eyebrow">01 / INTRODUCTION</p>
+      <h2>About me<span className="accent">.</span></h2>
+    </div>
+    <div className="about-copy">
+      <p>I’m Akash Nagarajan, a software development enthusiast who enjoys turning ideas into useful, well-crafted applications.</p>
+      <p>My work spans full-stack web development, mobile apps, and creative tools. I enjoy solving problems, learning new technologies, and building experiences that connect code with real-world needs.</p>
+      <a className="text-link" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+);
 export default SectionWrapper(About, "about");
